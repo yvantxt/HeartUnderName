@@ -1,4 +1,4 @@
-# HealthBar Plugin by yvant_dev
+# HealthBar Plugin by yvant
 # discord trolleryvant
 
 healthbar:
@@ -9,4 +9,4 @@ healthbar:
 # Placeholders supported:
 # %health% - shows player health (as integer)
 # %ping% - shows ping
-# You can also use any PlaceholderAPI placeholders.
+# You can also use any PlaceholderAPI placeholders
